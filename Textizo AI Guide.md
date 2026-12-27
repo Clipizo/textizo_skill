@@ -207,7 +207,7 @@ Do **not** write `...StartValue` on Out rows. Textizo ignores it.
 
 **Tracking extra.** A Tracking row can also have `Pivot`: what stays put while the pieces spread or close up.
 
-- `FuID { "center" }`: the middle of each line (the default).
+- `FuID { "center" }`: the middle of each line (the default). With a Stagger, the pieces the same distance from the middle move together, from the middle out, so both ends of a line land together on End Frame.
 - `FuID { "left" }`: the first letter or word of each line, so the text grows or gathers to the right.
 - `FuID { "right" }`: the last one.
 

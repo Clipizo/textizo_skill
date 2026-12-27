@@ -126,7 +126,7 @@ You can also start from an existing preset: `python tools/textizo_preset.py to-s
 - `to`.
 - `ease`: one of the ease names in guide section 6.
 - Explosion extras: `variance`, `damping`, `spin_x`, `spin_y`, `spin_z` (keep these 0), `pre_roll`, `reverse`.
-- Tracking extra: `pivot`, what stays put while the pieces spread or close up: `center` (the middle of each line, the default), `left` (the first letter or word of each line) or `right` (the last).
+- Tracking extra: `pivot`, what stays put while the pieces spread or close up: `center` (the middle of each line, the default; with a stagger the pieces go from the middle out and both ends land together), `left` (the first letter or word of each line) or `right` (the last).
 
 Rows you leave out are written as off.
 
